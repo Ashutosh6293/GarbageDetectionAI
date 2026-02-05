@@ -20,7 +20,7 @@ CONFIDENCE = 0.15
 
 # ===== Scan Settings =====
 SCAN_INTERVAL = 1800  # 30 minutes (seconds)
-ALERT_COOLDOWN = 1800  # 30 min per camera
+ALERT_COOLDOWN = 3600  # 30 min per camera
 
 # ===== Paths =====
 IMAGE_DIR = "detected_images"
